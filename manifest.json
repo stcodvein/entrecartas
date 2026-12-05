@@ -1,0 +1,20 @@
+{
+  "name": "Entre Cartas",
+  "short_name": "Entre Cartas",
+  "description": "Pequeno correio particular de correspondências entre Eloy e Aelia.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#E8DEC8",
+  "theme_color": "#5C212A",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='96' fill='%235C212A'/%3E%3Crect x='28' y='28' width='456' height='456' rx='74' fill='none' stroke='%23D6B97B' stroke-width='10' stroke-dasharray='18 12'/%3E%3Crect x='96' y='156' width='320' height='200' rx='18' fill='%23F6EFE2' stroke='%233E271A' stroke-width='10'/%3E%3Cpath d='M104 166 L256 274 L408 166' fill='none' stroke='%235C3A26' stroke-width='12' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='256' cy='268' r='34' fill='%235C212A' stroke='%23D6B97B' stroke-width='6'/%3E%3C/svg%3E",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
